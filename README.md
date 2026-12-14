@@ -22,6 +22,7 @@ title/version/page number), a rear cover and PDF bookmarks.
 .\build.ps1 --html-only          # write build\manual.html only (open in a browser)
 .\docx.ps1 export-wiki --only 06 # one chapter's wiki Markdown
 .\docx.ps1 seed --force          # re-create ALL chapters from the wiki (destroys edits!)
+.venv\Scripts\python merge_docx.py  # merge all chapters into build\Galileo-Manual.docx
 ```
 
 Requirements: Python 3.11+, Microsoft Edge (included with Windows 11) or Chrome, and

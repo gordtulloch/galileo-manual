@@ -77,4 +77,4 @@ appendix = true
 [[chapter]]
 docx = "B.-Plugins-Documentation.docx"
 appendix = true
-append = ["B1.-Science-Variable-Stars.docx", "B2.-AllSkyCam.docx"]
+append = ["B1.-Science-Variable-Stars.docx", "B2.-AllSkyCam.docx", "B3.-Skyshot-Solver.docx", "B4.-INDI-Server.docx", "B5.-Tetra3-Solver.docx", "B6.-Astrometry.net-Solver.docx"]
